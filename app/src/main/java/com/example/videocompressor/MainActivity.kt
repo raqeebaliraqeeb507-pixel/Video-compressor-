@@ -74,7 +74,7 @@ class MainActivity : AppCompatActivity() {
                     tvStatus.text = String.format("Compressing...\nOriginal: %.2f MB", originalSizeMB)
                 }
 
-                val cmd = "-y -i \"${inputFile.absolutePath}\" -vf \"scale='min(1080,iw)':-2\" -c:v libx264 -preset faster -crf 28 -pix_fmt yuv420p -c:a aac -b:a 128k \"${outputFile.absolutePath}\""
+                val cmd = "-y -i \"${inputFile.absolutePath}\" -vf \"scale='min(1080,iw)':-2\" -c:v libx264 -preset superfast -tune film -crf 27 -pix_fmt yuv420p -c:a aac -b:a 128k \"${outputFile.absolutePath}\""
 
                 FFmpegKit.executeAsync(cmd) { session ->
                     if (ReturnCode.isSuccess(session.returnCode)) {
