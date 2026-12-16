@@ -6,6 +6,7 @@
     android:gravity="center"
     android:padding="24dp"
     android:background="#121212">
+
     <TextView
         android:id="@+id/tvTitle"
         android:layout_width="wrap_content"
@@ -15,6 +16,7 @@
         android:textSize="24sp"
         android:textStyle="bold"
         android:layout_marginBottom="16dp" />
+
     <TextView
         android:id="@+id/tvStatus"
         android:layout_width="match_parent"
@@ -24,6 +26,7 @@
         android:textSize="16sp"
         android:gravity="center"
         android:layout_marginBottom="24dp" />
+
     <ProgressBar
         android:id="@+id/progressBar"
         style="?android:attr/progressBarStyleHorizontal"
@@ -32,6 +35,7 @@
         android:indeterminate="true"
         android:visibility="gone"
         android:layout_marginBottom="24dp" />
+
     <Button
         android:id="@+id/btnSelectVideo"
         android:layout_width="match_parent"
@@ -40,4 +44,5 @@
         android:textSize="16sp"
         android:backgroundTint="#00C853"
         android:textColor="#FFFFFF" />
+
 </LinearLayout>
