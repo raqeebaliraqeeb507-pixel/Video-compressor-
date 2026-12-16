@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- سبز ویڈیو فریم -->
+    <path
+        android:fillColor="#00C853"
+        android:pathData="M34,36h40c3.3,0 6,2.7 6,6v24c0,3.3 -2.7,6 -6,6H34c-3.3,0 -6,-2.7 -6,-6V42C28,38.7 30.7,36 34,36z" />
+    <!-- سفید پلے بٹن -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,46v16l14,-8z" />
+    <!-- اوپر سے نیچے دبانے والا کمپریشن تیر -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M54,32l-7,-7h4v-6h6v6h4z" />
+    <!-- نیچے سے اوپر دبانے والا کمپریشن تیر -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M54,76l7,7h-4v6h-6v-6h-4z" />
+</vector>
